@@ -2,18 +2,20 @@ import "./Navigation.css";
 import { FiHeart } from "react-icons/fi";
 import { AiOutlineShoppingCart, AiOutlineUserAdd } from "react-icons/ai";
 
-const Navigation = () => {
+const Navigation = ({ query, handleInputChange }) => {
   return (
     <nav>
-      <div class="nav-container">
+      <div className="nav-container">
         <input
           type="text"
+          value={query}
+          onChange={handleInputChange}
           className="search-input"
           placeholder="Enter your search shoes."
         />
       </div>
 
-      <div class="profile-container">
+      <div className="profile-container">
         <a href="#">
           <FiHeart className="nav-icons" />
         </a>

@@ -1,11 +1,11 @@
 .recommended-flex {
   display: flex;
-  margin-left: 20rem;
+  margin-left: 18rem;
 }
 
 .recommended-title {
-  margin-left: 20rem;
-  margin-bottom: 20px;
-  margin-top: 20px;
-  font-size: 20px;
+  margin-left: 18rem;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+  font-size: 1.3rem;
 }

@@ -1,16 +1,16 @@
 import "./Recommended.css";
+import Buttons from "../components/Buttons";
 
-const Recommended = () => {
+const Recommended = ({ handleClick }) => {
   return (
     <>
       <div>
         <h2 className="recommended-title">Recommended</h2>
-        <div class="recommended-flex">
-          <button className="btns">All Products</button>
-          <button className="btns">Nike</button>
-          <button className="btns">Adidas</button>
-          <button className="btns">Pums</button>
-          <button className="btns">Vans</button>
+        <div className="recommended-flex">
+          <Buttons onClickHandler={handleClick} value="" title="All Products" />
+          <Buttons onClickHandler={handleClick} value="Adidas" title="adidas" />
+          <Buttons onClickHandler={handleClick} value="Puma" title="puma" />
+          <Buttons onClickHandler={handleClick} value="Vans" title="vans" />
         </div>
       </div>
     </>
